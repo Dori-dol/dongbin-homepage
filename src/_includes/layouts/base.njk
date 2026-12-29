@@ -16,12 +16,27 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css?v=7">
+<style>
+.js .pat:not(.on) em{font-weight:400;color:#56665f}
+.js .hmix .addg:not(.on){font-weight:400;color:#56665f}
+.pat span,.pat em{font-size:15.5px}
+.hfine,.hmix .k{font-size:15px}
+@media (max-width:480px){.top nav{font-size:14.5px;gap:8px}}
+@media (max-width:820px){
+  .scene{padding:48px 0}
+  .scene .no{font-size:44px}
+  .scene h2{margin-bottom:14px}
+  .js .group{padding:6px 20px}
+  .js .ghead{margin:0;min-height:60px;cursor:pointer}
+  .js .ghead::after{content:"+";margin-left:auto;font-size:26px;color:var(--ac)}
+  .js .group.open .ghead::after{content:"−"}
+  .js .group:not(.open) .row,.js .group:not(.open) .gnote{display:none}
+}
+</style>
 <script>document.documentElement.className+=" js"</script>
-{%- if isHome %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MedicalClinic","name":"{{ site.name }}","telephone":"{{ site.phone }}","url":"{{ site.baseUrl }}","address":{"@type":"PostalAddress","addressCountry":"KR","addressRegion":"부산광역시","addressLocality":"연제구","streetAddress":"과정로 139 2층"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Wednesday","Friday"],"opens":"09:30","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Thursday"],"opens":"09:30","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:30","closes":"13:00"}]}
 </script>
-{%- endif %}
 </head>
 <body>
 <header class="top">
@@ -46,6 +61,7 @@
     <p>{{ site.address }} · 전화 {{ site.phone }} · 팩스 {{ site.fax }}</p>
     <p><a href="{{ site.blogUrl }}" target="_blank" rel="noopener noreferrer">네이버 블로그</a></p>
     <p class="fine">치료 효과와 경과는 개인에 따라 다를 수 있으며, 정확한 진단과 치료 계획은 내원 상담 후 결정됩니다.</p>
+    <p class="fine">지번 주소: 부산광역시 연제구 연산동 479-6 (연산9동)</p>
   </div>
 </footer>
 
