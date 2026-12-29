@@ -250,3 +250,12 @@ h1,h2,h3{line-height:1.3;letter-spacing:-.025em;font-weight:500}
 .steps.s6 li::after{display:none}
 .steps .do{margin-top:10px;color:var(--ac);font-weight:500}
 @media (min-width:821px){.steps.s4{grid-template-columns:repeat(4,1fr)}}
+
+@media (max-width:480px){
+  .top .bar{padding:0 14px}
+  .brand{flex-shrink:0;width:134px;height:24px}
+  .brand img{left:-25.4px;top:-21.2px;width:189.6px}
+  .top nav{gap:10px;font-size:13.5px;white-space:nowrap}
+  .hero h1{font-size:min(11vw,42px)}
+  .hero .actions{display:none}
+}
