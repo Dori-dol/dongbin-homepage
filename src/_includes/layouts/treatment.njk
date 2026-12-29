@@ -46,6 +46,8 @@ layout: layouts/base.njk
   </section>
   {%- endif %}
 
+  {%- if treatment.extra %}{% include treatment.extra %}{% endif %}
+
   <div class="wrap narrow">
     <div class="cta reveal">
       <div><b>증상이 걱정되신다면 편하게 문의하세요</b><small>평일 9:30 – 19:00 (화·목 20:00) · 토 13:00까지 · 공휴일 휴무</small></div>

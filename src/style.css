@@ -245,3 +245,8 @@ h1,h2,h3{line-height:1.3;letter-spacing:-.025em;font-weight:500}
   .steps,.hgroups,.hcard{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){.pat,.pat em,.hmix .addg{transition:none}.pat.pulse .dot::after{animation:none}}
+
+.steps.s6{padding:0;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.steps.s6 li::after{display:none}
+.steps .do{margin-top:10px;color:var(--ac);font-weight:500}
+@media (min-width:821px){.steps.s4{grid-template-columns:repeat(4,1fr)}}
