@@ -259,3 +259,7 @@ h1,h2,h3{line-height:1.3;letter-spacing:-.025em;font-weight:500}
   .hero h1{font-size:min(11vw,42px)}
   .hero .actions{display:none}
 }
+
+@media (max-width:480px){
+  .quick .qt{flex-basis:100%;margin-right:0}
+}
