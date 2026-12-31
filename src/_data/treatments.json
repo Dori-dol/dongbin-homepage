@@ -270,13 +270,15 @@
   },
   {
     "slug": "knee",
+    "custom": true,
+    "extra": "partials/knee.njk",
     "order": 5,
     "group": "leg",
     "navLabel": "무릎 통증",
     "title": "무릎 통증",
     "line": "계단을 오르내리거나 일어설 때 무릎이 시큰해요",
     "pageTitle": "무릎 통증·퇴행성관절염 | 부산 연제구 동빈한의원",
-    "metaDescription": "부산 연제구 동빈한의원 무릎 통증, 퇴행성관절염 진료. 계단이 부담스럽다면 증상을 확인해 보세요.",
+    "metaDescription": "부산 연제구 동빈한의원 무릎 통증 진료. 거위발 힘줄염, 장경인대증후군, 슬개하건염, 측부인대 손상, 추벽증후군, 관절염.",
     "heroTitle": "무릎 통증",
     "lead": "무릎이 시큰거려 계단이 부담스럽다면, 확인해 보세요.",
     "targets": [
